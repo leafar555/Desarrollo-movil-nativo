@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "347493183092",
+    "project_id": "practica15-82775",
+    "storage_bucket": "practica15-82775.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347493183092:android:20da15c04a7f8f2c3ceb21",
+        "android_client_info": {
+          "package_name": "com.example.practica15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9lCZVgcjEIuzIOlaFnLT_kcO4Vw2CDBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
